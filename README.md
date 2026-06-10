@@ -1,7 +1,6 @@
 # Задание 2. Финансовый калькулятор (Compose Multiplatform)
 
-Кроссплатформенный калькулятор сложного процента. Вариант **8**. Единый код на
-Kotlin Multiplatform + Compose Multiplatform для Android, Desktop, Web (iOS — настроен).
+Кроссплатформенный калькулятор сложного процента. Вариант **8**
 
 ## Возможности
 
@@ -18,7 +17,7 @@ Kotlin Multiplatform + Compose Multiplatform для Android, Desktop, Web (iOS �
 - Kotlin Multiplatform + Compose Multiplatform.
 - Математика на Kotlin (`FinanceCalculator`), `Canvas` для графика.
 - **kotlinx.serialization** + **multiplatform-settings** — история расчётов.
-- Состояние через `ViewModel` + `StateFlow` (вычисления синхронные, без сети).
+- Состояние через `ViewModel` + `StateFlow`
 
 ## Структура
 
@@ -27,10 +26,8 @@ Kotlin Multiplatform + Compose Multiplatform для Android, Desktop, Web (iOS �
 
 ## Сборка и запуск
 
-> Путь к проекту не должен содержать кириллицу (ограничение Android Gradle Plugin на Windows).
-
 ```bash
-./gradlew :desktopApp:run                       # Desktop — проще всего
+./gradlew :desktopApp:run                       # Desktop
 ./gradlew :webApp:wasmJsBrowserDevelopmentRun   # Web
 ./gradlew :androidApp:assembleDebug             # Android (или конфигурация androidApp в IDE)
 ```
